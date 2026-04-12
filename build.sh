@@ -2,9 +2,11 @@
 
 # 先执行 prepare-packages.sh 此脚本用于拷贝所有自定义ipk到packages目录
 # sh prepare-packages.sh
+
 # 以下是仓库内的包名 你可以在openwrt官网仓库查询插件名称
 # https://downloads.openwrt.org/releases/24.10.2/packages/x86_64/luci/
 # https://mirrors.aliyun.com/openwrt/releases/24.10.2/packages/x86_64/luci/
+
 BASE_PACKAGES=""
 # ==============================================================================
 # 1. 网络核心（替换dnsmasq为完整版，满足OpenClash依赖）
@@ -74,6 +76,7 @@ BASE_PACKAGES="$BASE_PACKAGES luci-i18n-p910nd-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-lua-runtime"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-filetransfer"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-filetransfer-zh-cn"
+
 # 第三方插件 argon主题 luci-theme-argon 紫色主题 3个ipk
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-argon"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-argon-config-zh-cn"
@@ -81,6 +84,7 @@ BASE_PACKAGES="$BASE_PACKAGES luci-i18n-p910nd-zh-cn"
 
 # 第三方插件 istore 应用商店
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-store"
+
 # 第三方插件 首页和网络向导
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-quickstart"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-quickstart-zh-cn"
